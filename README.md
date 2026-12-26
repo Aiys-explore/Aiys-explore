@@ -8,6 +8,48 @@ I build tools for fund operations, market research, and AI-assisted work.
 
 **[打开三个系统的交互介绍 ↗](https://aiys-explore.github.io/xb-workbench/)**
 
+## 近期重点项目 · Featured Projects
+
+### Orbit
+
+Windows 本地 AI Agent 状态胶囊与工作台，支持一键审批与跨 Agent MCP 协同（Claude Code / Codex / ZCode / MiniMax Code / DeepSeek Harness）。
+
+Local-first Windows desktop HUD and workbench for AI coding agents, featuring an always-on-top status capsule, one-click approvals, and cross-agent MCP support.
+
+[查看源码](https://github.com/Aiys-explore/orbit)
+
+### Excelink
+
+Windows 桌面版 Word 插件，按 `{{字段名}}` 关联 Excel 底稿，批量同步更新正文与表格，默认只读并支持按需受控回写。
+
+Windows Word COM add-in that binds `{{field}}` placeholders to Excel workbooks for batch report updates and controlled write-back.
+
+[查看源码](https://github.com/Aiys-explore/Excelink)
+
+### FundHarbor
+
+本地优先的私募基金运营工作台，覆盖出资通知、逐笔 Carry、会计凭证、合并报表与 LP 通知。
+
+Local-first private capital operations workbench for Windows, covering capital calls, deal-by-deal carry, journal entries, consolidation, and LP notices.
+
+[查看源码](https://github.com/Aiys-explore/fundharbor) · [在线演示 ↗](https://aiys-explore.github.io/fundharbor/)
+
+### Meridian OMS
+
+开源投资订单管理系统（OMS）模拟器，用同一本组合账追踪交易指令、组合风险、清算交收、现金预测与日终对账。
+
+Open-source investment OMS simulator with one unified ledger for orders, portfolio risk, settlement, cash forecasts, and daily reconciliation.
+
+[查看源码](https://github.com/Aiys-explore/meridian-oms) · [在线演示 ↗](https://aiys-explore.github.io/meridian-oms/)
+
+### ELP365
+
+AI 英语学习网站。
+
+AI-powered English learning web app.
+
+[打开网站 ↗](https://elp365.coze.site)
+
 ## 从底稿到交付
 
 从 Excel 底稿到报告，从文件到 Outlook 草稿，从流水到会计凭证。截图中的报告数据、收件人和账套均为演示样例。
